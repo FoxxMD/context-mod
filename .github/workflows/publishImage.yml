@@ -11,15 +11,16 @@ name: Publish Docker image to registries
 # https://github.com/docker/metadata-action
 
 on:
-  push:
-    branches:
-      - 'master'
-      - 'edge'
-    tags:
-      - '*.*.*'
-    # don't trigger if just updating docs
-    paths-ignore:
-      - '**.md'
+  # push:
+  #   branches:
+  #     - 'master'
+  #     - 'edge'
+  #   tags:
+  #     - '*.*.*'
+  #   # don't trigger if just updating docs
+  #   paths-ignore:
+  #     - '**.md'
+  workflow_dispatch:
 
 jobs:
   push_to_registry:
