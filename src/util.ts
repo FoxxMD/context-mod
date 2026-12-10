@@ -151,7 +151,7 @@ const CWD = process.cwd();
 const errorAwareFormat = {
     transform: (einfo: any, {stack = true}: any = {}) => {
 
-        // because winston logger.child() re-assigns its input to an object ALWAYS the object we recieve here will never actually be of type Error
+        // because winston logger.child() re-assigns its input to an object ALWAYS the object we receive here will never actually be of type Error
         const includeStack = stack && (!isProbablyError(einfo, 'simpleerror') && !isProbablyError(einfo.message, 'simpleerror'));
 
         if (!isProbablyError(einfo.message) && !isProbablyError(einfo)) {
